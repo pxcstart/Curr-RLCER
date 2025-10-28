@@ -1,0 +1,8 @@
+train_datasets:
+    - json_path:  ./dataset/baby/train/judge_baby_train.jsonl
+
+val_datasets:
+    - json_path: ./dataset/baby/val/judge_baby_val.jsonl
+
+test_datasets:
+    - json_path: ./dataset/baby/test/judge_baby_test.jsonl

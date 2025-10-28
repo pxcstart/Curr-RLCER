@@ -1,0 +1,8 @@
+train_datasets:
+  - json_path: ./dataset/sports/train/judge_sports_train.jsonl
+
+val_datasets:
+  - json_path: ./dataset/sports/val/judge_sports_val.jsonl
+
+test_datasets:
+  - json_path: ./dataset/sports/test/judge_sports_test.jsonl

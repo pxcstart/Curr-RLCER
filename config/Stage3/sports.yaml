@@ -1,0 +1,8 @@
+train_datasets:
+  - json_path: ./dataset/sports/train/explain_grpo_sports_train.jsonl
+
+val_datasets:
+  - json_path: ./dataset/sports/val/explain_grpo_sports_val.jsonl
+
+test_datasets:
+  - json_path: ./dataset/sports/test/explain_grpo_sports_test.jsonl

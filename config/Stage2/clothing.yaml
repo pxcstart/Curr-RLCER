@@ -1,0 +1,8 @@
+train_datasets:
+  - json_path: ./dataset/clothing/train/choose_clothing_train.jsonl
+
+val_datasets:
+  - json_path: ./dataset/clothing/val/choose_clothing_val.jsonl
+
+test_datasets:
+  - json_path: ./dataset/clothing/test/choose_clothing_test.jsonl

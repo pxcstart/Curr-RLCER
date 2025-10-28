@@ -1,0 +1,8 @@
+train_datasets:
+  - json_path: ./dataset/clothing/train/explain_grpo_clothing_train.jsonl
+
+val_datasets:
+  - json_path: ./dataset/clothing/val/explain_grpo_clothing_val.jsonl
+
+test_datasets:
+  - json_path: ./dataset/clothing/test/explain_grpo_clothing_test.jsonl

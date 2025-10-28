@@ -1,0 +1,16 @@
+trl dpo \
+    --output_dir ./model/DPO/sports \
+    --model_name_or_path ./model/Stage2/sports \
+    --dataset_name pxcstart/rlhf_rec_sports \
+    --max_length 512 \
+    --per_device_train_batch_size 1 \
+    --gradient_accumulation_steps 1 \
+    --logging_steps 1 \
+    --bf16 \
+    --torch_dtype bfloat16 \
+    --data_seed 42 \
+    --gradient_checkpointing false \
+    --num_train_epochs 1 \
+    --save_steps 100 \
+    --save_only_model true \
+    --beta 0.1

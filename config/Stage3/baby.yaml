@@ -1,0 +1,8 @@
+train_datasets:
+  - json_path: ./dataset/baby/train/explain_grpo_baby_train.jsonl
+
+val_datasets:
+  - json_path: ./dataset/baby/val/explain_grpo_baby_val.jsonl
+
+test_datasets:
+  - json_path: ./dataset/baby/test/explain_grpo_baby_test.jsonl
